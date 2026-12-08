@@ -1,7 +1,7 @@
 # Escopo do Projeto — Bloco de inatividade (`block_inactivity`)
 
 - **Versão do documento:** 1.0
-- **Data:** 06/12/2026
+- **Data:** 07/12/2026
 - **Autor:** Ana Layra Costa de Holanda, Anna Livya da Silva Lima, José Antônio Oliveira dos Santos, Maysa de Lima Nascimento e Mileny Alves de Souza
 - **Tipo de plugin:** `block_`
 - **Compatibilidade alvo:** Moodle 5.2
@@ -289,4 +289,4 @@ Não se aplica o mapeamento de tabelas próprias — o plugin implementa `\core_
 
 | Data | Versão doc | Alteração |
 |---|---|---|
-| 06/12/2026 | 1.0 | Escopo inicial completo da V1 do `block_inactivity`. |
+| 07/12/2026 | 1.0 | Escopo inicial completo da V1 do `block_inactivity`. |
